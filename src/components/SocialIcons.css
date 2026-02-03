@@ -1,0 +1,76 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #f5f8f9;
+  border-radius: 50%;
+  padding: 15px;
+  margin: 10px;
+  width: 55px;
+  height: 55px;
+  font-size: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.wrapper .icon img {
+  width: 25px;
+  height: 25px;
+}
+
+.wrapper .icon span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper .icon:hover {
+  color: #fff;
+}
+
+.wrapper .icon:hover img {
+  filter: invert(1);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: -45px;
+  background: #333;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.wrapper .icon:hover .tooltip {
+  opacity: 1;
+}
+
+/* Individual Colors */
+.facebook:hover {
+  background: #1877f2;
+}
+.twitter:hover {
+  background: #000;
+}
+.instagram:hover {
+  background: #e1306c;
+}
+.github:hover {
+  background: #333;
+}
+.youtube:hover {
+  background: #ff0000;
+}
